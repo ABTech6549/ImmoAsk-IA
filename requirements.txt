@@ -1,0 +1,11 @@
+streamlit
+pandas
+sentence-transformers
+faiss-cpu
+numpy
+speech_recognition
+streamlit-folium
+folium
+requests
+beautifulsoup4
+PyAudio
